@@ -8,6 +8,6 @@ use Illuminate\Database\Eloquent\Model;
 class Progdi extends Model
 {
     use HasFactory;
-    protected $primaryKey ='id_progdi';
+    protected $primaryKey ='id';
     protected $fillable = ['nm_fakultas', 'nm_progdi'];
 }

@@ -66,7 +66,7 @@ class ProgdiController extends Controller
      */
     public function edit(progdi $progdi)
     {
-        return view('prgdi.edit',compact('progdi'));
+        return view('progdi.edit',compact('progdi'));
     }
 
     /**
